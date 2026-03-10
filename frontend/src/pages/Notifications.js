@@ -6,7 +6,7 @@ const Notifications = () => {
 
     // Mock data for initial UI setup
     const notifications = [
-        { id: 1, message: "Your ride with John D. has been confirmed!", time: "2 mins ago" },
+        { id: 1, message: "Your ride with Aditya kumar has been confirmed!", time: "2 mins ago" },
         { id: 2, message: "Driver is 5 mins away from your location.", time: "10 mins ago" },
         { id: 3, message: "Welcome to UCab! Enjoy your first ride.", time: "1 day ago" }
     ];
@@ -36,7 +36,7 @@ const Notifications = () => {
     const activeNavItemStyle = {
         ...navItemStyle,
         backgroundColor: '#e7f0ff',
-        color: '#007bff',
+        color: '#c5cc00',
         fontWeight: 'bold'
     };
 

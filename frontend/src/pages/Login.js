@@ -20,7 +20,7 @@ const Login = () => {
   return (
     <div style={{ height: '100vh', display: 'flex', justifyContent: 'center', alignItems: 'center', backgroundColor: '#f4f7fe' }}>
       <div style={{ backgroundColor: '#fff', padding: '40px', borderRadius: '12px', boxShadow: '0 8px 16px rgba(0,0,0,0.1)', width: '350px' }}>
-        <h2 style={{ textAlign: 'center', color: '#0052cc', marginBottom: '20px' }}>Login to Ucab</h2>
+        <h2 style={{ textAlign: 'center', color: '#c5cc00', marginBottom: '20px' }}>Login to Ucab</h2>
         <form onSubmit={handleLogin}>
           <div style={{ marginBottom: '15px' }}>
             <label>Email</label>
@@ -30,12 +30,12 @@ const Login = () => {
             <label>Password</label>
             <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Password" style={{ width: '100%', padding: '10px', marginTop: '5px', borderRadius: '5px', border: '1px solid #ccc' }} />
           </div>
-          <button type="submit" style={{ width: '100%', padding: '12px', backgroundColor: '#0052cc', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer', fontWeight: 'bold' }}>
+          <button type="submit" style={{ width: '100%', padding: '12px', backgroundColor: '#c5cc00', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer', fontWeight: 'bold' }}>
             Login
           </button>
         </form>
         <p style={{ textAlign: 'center', marginTop: '15px', fontSize: '14px' }}>
-          Don't have an account? <span style={{ color: '#0052cc', cursor: 'pointer' }} onClick={() => navigate('/register')}>Register</span>
+          Don't have an account? <span style={{ color: '#c5cc00', cursor: 'pointer' }} onClick={() => navigate('/register')}>Register</span>
         </p>
       </div>
     </div>

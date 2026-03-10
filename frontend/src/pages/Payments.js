@@ -24,7 +24,7 @@ const Payments = () => {
     />
     {/* Brand name displayed next to the logo */}
     <h2 style={{ 
-        color: '#007bff', 
+        color: '#c5cc00', 
         margin: 0, 
         fontSize: '42px', 
         fontWeight: 'bold' 
@@ -65,13 +65,13 @@ const Payments = () => {
 // Reuse your existing styles or use these:
 const containerStyle = { display: 'flex', height: '100vh', backgroundColor: '#f8f9fc' };
 const sidebarStyle = { width: '280px', backgroundColor: '#fff', padding: '40px 24px', borderRight: '1px solid #edf2f7' };
-const logoStyle = { color: '#0052cc', fontSize: '32px', fontWeight: '800', marginBottom: '50px' };
+const logoStyle = { color: '#c5cc00', fontSize: '32px', fontWeight: '800', marginBottom: '50px' };
 const navItemStyle = { padding: '14px 16px', cursor: 'pointer', borderRadius: '8px', color: '#64748b', marginBottom: '8px' };
-const activeNavItemStyle = { ...navItemStyle, backgroundColor: '#f0f7ff', color: '#0052cc', fontWeight: '600' };
+const activeNavItemStyle = { ...navItemStyle, backgroundColor: '#f0f7ff', color: '#c5cc00', fontWeight: '600' };
 const mainAreaStyle = { flex: 1, padding: '40px' };
 const cardStyle = { backgroundColor: '#fff', padding: '25px', borderRadius: '16px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)', marginBottom: '25px' };
 const paymentItem = { display: 'flex', justifyContent: 'space-between', padding: '15px', border: '1px solid #e2e8f0', borderRadius: '10px', marginTop: '15px' };
 const tagStyle = { backgroundColor: '#e1effe', color: '#1e42af', padding: '2px 8px', borderRadius: '4px', fontSize: '12px' };
-const addBtnStyle = { marginTop: '20px', padding: '10px 20px', backgroundColor: '#0052cc', color: '#fff', border: 'none', borderRadius: '8px', cursor: 'pointer' };
+const addBtnStyle = { marginTop: '20px', padding: '10px 20px', backgroundColor: '#c5cc00', color: '#fff', border: 'none', borderRadius: '8px', cursor: 'pointer' };
 
 export default Payments;

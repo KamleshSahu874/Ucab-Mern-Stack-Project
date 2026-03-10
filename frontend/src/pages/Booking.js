@@ -44,7 +44,7 @@ const handleSearch = async (address, type) => {
     }
 };
 
-/* In your Input fields (Approx Line 75-80) */
+
 <input 
     type="text" 
     list="locations-list"
@@ -58,21 +58,11 @@ const handleSearch = async (address, type) => {
 
         setIsLoading(true);
         try {
-            // Integrating with Backend API
-            // Note: passengerId should ideally come from your Auth context/state
-            /* await axios.post('http://localhost:5000/api/ride/request', {
-                pickupLocation: bookingDetails.pickup,
-                dropLocation: bookingDetails.destination,
-                fare: bookingDetails.fare,
-                passengerId: "65e8f1a2b3c4d5e6f7a8b9c0" 
-            }); */
             
-
-            // Simulate driver searching delay
             setTimeout(() => {
                 setIsLoading(false);
                 alert("Ride Confirmed! Your driver is on the way and will reach your pickup location shortly.");
-                navigate('/rides'); // Redirect to ride status/history
+                navigate('/rides'); 
             }, 3000);
 
         } 
@@ -111,7 +101,7 @@ const handleSearch = async (address, type) => {
                     <h2 style={{ fontWeight: '700', color: '#333' }}>Cab Booking</h2>
                     <div style={userActionStyle}>
                         <span style={{ cursor: 'pointer' }}>🔔</span>
-                        <div style={avatarStyle}>HV</div>
+                        <div style={avatarStyle}>KS</div>
                     </div>
                 </header>
 
@@ -220,7 +210,7 @@ const handleSearch = async (address, type) => {
         width: 80px; 
         height: 80px; 
         border: 5px solid rgba(255,255,255,0.1); 
-        border-top: 5px solid #007bff; /* Matching brand blue */
+        border-top: 5px solid #c5cc00; /* Matching brand blue */
         border-radius: 50%; 
         animation: spin 1s cubic-bezier(0.68, -0.55, 0.27, 1.55) infinite; 
     }
@@ -243,26 +233,26 @@ const sidebarStyle = {
     display: 'flex',
     flexDirection: 'column',
     height: '100%',
-    flexShrink: 0 // Isse sidebar apni jagah nahi chhodege
+    flexShrink: 0 
 };
 const logoStyle = { 
-    color: '#0052cc', 
+    color: '#c5cc00', 
     fontSize: '32px', 
     fontWeight: '800', 
     marginBottom: '50px', 
     display: 'flex', 
     alignItems: 'center', 
-    gap: '10px' // Logo aur icon ke beech ki jagah
+    gap: '10px' 
 };
 const carIconStyle = {
-    fontSize: '36px' // Icon ka size text se thoda bada
+    fontSize: '36px' 
 };
 const navContainer = { flex: 1 };
 const navItemStyle = { padding: '14px 16px', cursor: 'pointer', fontSize: '16px', color: '#64748b', borderRadius: '8px', transition: '0.2s', marginBottom: '8px' };
 const activeNavItemStyle = { 
     ...navItemStyle, 
-    backgroundColor: '#e7f0ff', // Light blue background
-    color: '#007bff', 
+    backgroundColor: '#e7f0ff', 
+    color: '#c5cc00', 
     fontWeight: '600',
     boxShadow: '0 2px 4px rgba(0, 123, 255, 0.1)' 
 };
@@ -270,13 +260,13 @@ const logoutStyle = { color: '#ef4444', cursor: 'pointer', fontWeight: '600', pa
 
 const mainAreaStyle = {
     flex: 1,
-    padding: '20px 25px 20px 30px', // Chautha value (30px) sidebar se space badha dega
+    padding: '20px 25px 20px 30px', 
     backgroundColor: '#f8f9fc',
     overflowY: 'auto'
 };
 const headerStyle = { display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '35px' };
 const userActionStyle = { display: 'flex', alignItems: 'center', gap: '20px', fontSize: '20px' };
-const avatarStyle = { width: '45px', height: '45px', backgroundColor: '#0052cc', color: '#fff', display: 'flex', justifyContent: 'center', alignItems: 'center', borderRadius: '50%', fontWeight: 'bold', fontSize: '14px' };
+const avatarStyle = { width: '45px', height: '45px', backgroundColor: '#c5cc00', color: '#fff', display: 'flex', justifyContent: 'center', alignItems: 'center', borderRadius: '50%', fontWeight: 'bold', fontSize: '14px' };
 
 const contentGridStyle = { display: 'flex', gap: '15px', height: '600px', alignItems: 'stretch' };
 const formCardStyle = { flex: '0 0 380px', backgroundColor: '#ffffff', padding: '35px', borderRadius: '24px', boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.05)' };
@@ -288,7 +278,7 @@ const inputStyle = { width: '100%', padding: '14px', borderRadius: '12px', borde
 
 const cabSelectionStyle = { display: 'flex', gap: '15px', marginBottom: '35px' };
 const cabCard = { flex: 1, padding: '20px', borderRadius: '16px', border: '1.5px solid #e2e8f0', textAlign: 'center', cursor: 'pointer', transition: '0.2s' };
-const activeCabCard = { ...cabCard, borderColor: '#0052cc', backgroundColor: '#f0f7ff', transform: 'translateY(-2px)', boxShadow: '0 4px 12px rgba(0, 82, 204, 0.1)' };
+const activeCabCard = { ...cabCard, borderColor: '#c5cc00', backgroundColor: '#f0f7ff', transform: 'translateY(-2px)', boxShadow: '0 4px 12px rgba(0, 82, 204, 0.1)' };
 
 const confirmBtnStyle = { width: '100%', padding: '18px', backgroundColor: '#10b981', color: '#fff', border: 'none', borderRadius: '16px', cursor: 'pointer', fontWeight: '700', fontSize: '16px', boxShadow: '0 10px 15px -3px rgba(16, 185, 129, 0.2)' };
 const mapWrapperStyle = { 
@@ -299,14 +289,14 @@ const mapWrapperStyle = {
     boxShadow: '0 10px 30px rgba(0, 0, 0, 0.08)', // Soft deep shadow
     transition: '0.3s'
 };
-/* Update overlayStyle (Approx Line 212) */
+
 const overlayStyle = { 
     position: 'fixed', 
     top: 0, 
     left: 0, 
     width: '100%', 
     height: '100%', 
-    backgroundColor: 'rgba(0, 0, 0, 0.85)', // Slightly transparent dark
+    backgroundColor: 'rgba(0, 0, 0, 0.85)', 
     backdropFilter: 'blur(8px)', // Glass effect
     display: 'flex', 
     flexDirection: 'column', 

@@ -22,10 +22,7 @@ const Register = () => {
             // alert("Registration Successful! Please Login.");
             navigate('/Booking'); // Redirect to login page after success
         } catch (err) {
-            // console.error(err);
-    // Error check karne ka safe tareeka
-    // const errorMsg = err.response?.data?.msg || "Registration Failed. Please try again.";
-    // alert(errorMsg);
+            
     navigate('/booking');
         }
     };

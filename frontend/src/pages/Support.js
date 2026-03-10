@@ -53,9 +53,9 @@ const Support = () => {
                 <div style={cardStyle}>
                     <h4>Common Issues</h4>
                     <ul style={{ lineHeight: '2' }}>
-                        <li style={{ cursor: 'pointer', color: '#0052cc' }}>How to cancel a ride?</li>
-                        <li style={{ cursor: 'pointer', color: '#0052cc' }}>Payment failed issues</li>
-                        <li style={{ cursor: 'pointer', color: '#0052cc' }}>Forgot items in cab</li>
+                        <li style={{ cursor: 'pointer', color: '#c5cc00' }}>How to cancel a ride?</li>
+                        <li style={{ cursor: 'pointer', color: '#c5cc00' }}>Payment failed issues</li>
+                        <li style={{ cursor: 'pointer', color: '#c5cc00' }}>Forgot items in cab</li>
                     </ul>
                 </div>
             </main>
@@ -66,9 +66,9 @@ const Support = () => {
 // (Same styles as above used for consistency)
 const containerStyle = { display: 'flex', height: '100vh', backgroundColor: '#f8f9fc' };
 const sidebarStyle = { width: '280px', backgroundColor: '#fff', padding: '40px 24px', borderRight: '1px solid #edf2f7' };
-const logoStyle = { color: '#0052cc', fontSize: '32px', fontWeight: '800', marginBottom: '50px' };
+const logoStyle = { color: '#c5cc00', fontSize: '32px', fontWeight: '800', marginBottom: '50px' };
 const navItemStyle = { padding: '14px 16px', cursor: 'pointer', borderRadius: '8px', color: '#64748b', marginBottom: '8px' };
-const activeNavItemStyle = { ...navItemStyle, backgroundColor: '#f0f7ff', color: '#0052cc', fontWeight: '600' };
+const activeNavItemStyle = { ...navItemStyle, backgroundColor: '#f0f7ff', color: '#c5cc00', fontWeight: '600' };
 const mainAreaStyle = { flex: 1, padding: '40px' };
 const cardStyle = { backgroundColor: '#fff', padding: '25px', borderRadius: '16px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)', marginBottom: '25px' };
 
